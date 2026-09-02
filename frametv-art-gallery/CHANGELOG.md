@@ -1,3 +1,6 @@
+## v2.0.0
+- Updated to version [`v2.0.0`](https://github.com/mrtncode/frametv-art-gallery/releases/tag/v2.0.0)
+
 ## v1.1.0
 - Updated to version [`v1.1.0`](https://github.com/mrtncode/frametv-art-gallery/releases/tag/v1.1.0)
 
